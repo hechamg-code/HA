@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src 'self'; connect-src 'self' https://api.counterapi.dev; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <title>HESHAM ACADEMY | رؤية ثاقبة .. معرفة راسخة</title>
+  <meta name="description" content="HESHAM ACADEMY - أكاديمية تعليمية فاخرة متخصصة في الفيزياء والعلوم بتقنية المحاكاة ثلاثية الأبعاد للطلاب والمعلمين والمهتمين بالعلوم." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+
+  <!-- Google Fonts: Arabic (Cairo & Amiri) + Luxury English (Cinzel, Plus Jakarta Sans, JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800;900&family=Cinzel:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-ar">
+  <!-- Ambient Background Mesh -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-gold"></div>
+    <div class="ambient-orb orb-sapphire"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-lockup" aria-label="HESHAM ACADEMY Home">
+        <div class="brand-emblem protected-media">
+          <img src="assets/logo.jpg" alt="HESHAM ACADEMY Logo" draggable="false" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HESHAM ACADEMY</span>
+          <span class="brand-motto" data-i18n="brandMotto">رؤية ثاقبة .. معرفة راسخة</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#hero" data-i18n="navHome">الرئيسية</a>
+        <a href="#lab3d" data-i18n="navLab">المختبر 3D</a>
+        <a href="#tracks" data-i18n="navTracks">المسارات</a>
+        <a href="#library" data-i18n="navLibrary">المكتبة</a>
+        <a href="#audience" data-i18n="navAudience">الجمهور</a>
+        <a href="#vision" data-i18n="navVision">الهوية</a>
+        <a href="#enroll" data-i18n="navEnroll">التسجيل</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="visitor-widget-wrap">
+          <button type="button" class="visitor-pill" id="visitorPillBtn" aria-expanded="false" aria-controls="telemetryPopover" title="Visitor Counter & Protection">
+            <svg class="visitor-eye-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+            <span class="visitor-count-num" id="visitorCountText">1</span>
+            <span class="visitor-label desktop-only" data-i18n="visitorLabelShort">زائر</span>
+          </button>
+
+          <div class="telemetry-popover" id="telemetryPopover" role="region" aria-hidden="true">
+            <div class="popover-head">
+              <strong data-i18n="telemetryTitle">إحصائيات الزوار والحماية</strong>
+              <button type="button" class="popover-close" id="closeTelemetryBtn" aria-label="Close">✕</button>
+            </div>
+            <div class="popover-metric-row">
+              <div>
+                <span class="popover-kicker" data-i18n="popoverVisitsLabel">إجمالي الزيارات المسجلة</span>
+                <div class="popover-big-num" id="popoverVisitorCount">1</div>
+              </div>
+              <button type="button" class="refresh-count-btn" id="refreshVisitorsBtn" title="Refresh count">↻</button>
+            </div>
+            <div class="popover-source-row">
+              <span class="source-dot"></span>
+              <span id="visitorSourceBadge" data-source="local">تتبع جلسة محلي</span>
+            </div>
+            <div class="shield-divider"></div>
+            <div class="shield-heading" data-i18n="shieldsHeading">وسائل الحماية النشطة</div>
+            <ul class="shield-list">
+              <li><span>🛡</span><span data-i18n="shieldCsp">سياسة أمان المحتوى CSP &amp; _headers</span></li>
+              <li><span>🤖</span><span data-i18n="shieldBot">حماية النماذج ضد الروبوتات (Honeypot)</span></li>
+              <li><span>🧹</span><span data-i18n="shieldXss">تنقية المدخلات ومنع حقن XSS</span></li>
+              <li><span>🔒</span><span data-i18n="shieldMedia">حماية الشعار والوسائط من النسخ المباشر</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch Language">
+          <span class="lang-badge" id="langBadge">EN</span>
+          <span class="lang-label" data-i18n="langSwitchText">English</span>
+        </button>
+        <a href="#lab3d" class="btn btn-gold btn-sm desktop-only" data-i18n="ctaTryLab">جرب المختبر 3D</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Opening Video + 3D WebGL Overlay -->
+  <section class="hero-section" id="hero">
+    <div class="hero-video-wrapper">
+      <video
+        id="heroVideo"
+        class="hero-video protected-media"
+        autoplay
+        muted
+        loop
+        playsinline
+        controlsList="nodownload"
+        disablePictureInPicture
+        poster="assets/logo.jpg"
+      >
+        <source src="assets/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-scrim"></div>
+      <canvas id="hero3dCanvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text-col">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="heroBadge">الأكاديمية الملكية للفيزياء والعلوم ثلاثية الأبعاد</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-gold" data-i18n="heroTitleLine1">رؤية ثاقبة ..</span>
+          <span class="title-light" data-i18n="heroTitleLine2">معرفة راسخة في الفيزياء والعلوم</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          منصة تعليمية فاخرة تمزج بين دقة المنهج العلمي وتقنية المحاكاة ثلاثية الأبعاد التفاعلية، صُممت خصيصاً للطلاب والمعلمين والشغوفين باكتشاف قوانين الكون.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#lab3d" class="btn btn-gold btn-lg">
+            <span data-i18n="heroPrimaryCta">استكشف المختبر ثلاثي الأبعاد</span>
+            <span class="btn-arrow">✦</span>
+          </a>
+          <a href="#tracks" class="btn btn-glass btn-lg">
+            <span data-i18n="heroSecondaryCta">تصفح المسارات العلمية</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">3D</span>
+            <span class="metric-label" data-i18n="metric1">محاكاة تفاعلية فورية</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">AR / EN</span>
+            <span class="metric-label" data-i18n="metric2">تعليم ثنائي اللغة</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">2</span>
+            <span class="metric-label" data-i18n="metric3">الفيزياء والعلوم الشاملة</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Luxury Crest & Video Control Card -->
+      <div class="hero-visual-col">
+        <div class="luxury-crest-card tilt-card">
+          <div class="crest-glow"></div>
+          <div class="crest-frame protected-media">
+            <img src="assets/logo.jpg" alt="HESHAM ACADEMY Official Crest" class="crest-image" draggable="false" />
+          </div>
+          <div class="crest-caption">
+            <span class="crest-tag" data-i18n="crestTag">الهوية الرسمية</span>
+            <h3>HESHAM ACADEMY</h3>
+            <p data-i18n="crestSub">الفيزياء • العلوم • المحاكاة ثلاثية الأبعاد</p>
+          </div>
+          <div class="video-controls-bar">
+            <button type="button" id="videoPlayToggle" class="video-ctrl-btn" title="Play/Pause">
+              <span id="playIcon">❚❚</span>
+              <span data-i18n="videoPause">إيقاف الفيديو</span>
+            </button>
+            <button type="button" id="videoMuteToggle" class="video-ctrl-btn" title="Mute/Unmute">
+              <span id="muteIcon">🔇</span>
+              <span data-i18n="videoUnmute">تشغيل الصوت</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#lab3d" class="scroll-indicator" aria-label="Scroll to 3D Lab">
+      <span class="scroll-line"></span>
+      <span class="scroll-text" data-i18n="scrollHint">اكتشف البُعد الثالث</span>
+    </a>
+  </section>
+
+  <!-- Interactive 3D Physics & Science Lab Section -->
+  <section class="section lab-section" id="lab3d">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="labEyebrow">مختبر التقنية ثلاثية الأبعاد</span>
+        <h2 class="section-title" data-i18n="labTitle">اختبر القوانين الفيزيائية باللمس والدوران الثلاثي الأبعاد</h2>
+        <p class="section-desc" data-i18n="labDesc">
+          اسحب النموذج بالماوس أو الإصبع لتدويره بزاوية 360 درجة، وتحكم في المعاملات الفيزيائية لحظياً لملاحظة الأثر العلمي بدقة.
+        </p>
+      </div>
+
+      <div class="lab-workbench">
+        <!-- 3D Viewport -->
+        <div class="lab-viewport-card">
+          <div class="lab-hud-top">
+            <div class="hud-badge">
+              <span class="hud-dot"></span>
+              <span id="labModeLabel">النموذج الذري الكمي 3D</span>
+            </div>
+            <div class="hud-formula" id="labFormula">Eₙ = -13.6 / n² eV</div>
+          </div>
+
+          <div class="lab-canvas-wrap" id="labCanvasContainer">
+            <canvas id="lab3dCanvas"></canvas>
+            <div class="lab-interaction-hint" data-i18n="labDragHint">اسحب للتدوير • عجلة الفأرة للتقريب</div>
+          </div>
+
+          <div class="lab-hud-bottom">
+            <div class="telemetry-chip">
+              <span class="t-label" data-i18n="telParam1">التردد / السرعة</span>
+              <span class="t-val" id="telSpeedVal">1.00×</span>
+            </div>
+            <div class="telemetry-chip">
+              <span class="t-label" data-i18n="telParam2">مستوى الطاقة / الشدة</span>
+              <span class="t-val" id="telEnergyVal">n = 3</span>
+            </div>
+            <div class="telemetry-chip">
+              <span class="t-label" data-i18n="telEngine">المحرك</span>
+              <span class="t-val" id="telEngineVal">WebGL 3D</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab Controls Panel -->
+        <aside class="lab-controls-card">
+          <h3 class="controls-heading" data-i18n="controlsHeading">اختر تجربة المحاكاة</h3>
+
+          <div class="sim-mode-list" role="tablist" aria-label="3D Simulation Modes">
+            <button type="button" class="sim-mode-btn active" data-mode="atom" role="tab" aria-selected="true">
+              <span class="sim-icon">⚛</span>
+              <span class="sim-info">
+                <strong data-i18n="modeAtomTitle">النموذج الذري والمدارات</strong>
+                <small data-i18n="modeAtomSub">فيزياء الكم • مستويات الطاقة</small>
+              </span>
+            </button>
+
+            <button type="button" class="sim-mode-btn" data-mode="gravity" role="tab" aria-selected="false">
+              <span class="sim-icon">🪐</span>
+              <span class="sim-info">
+                <strong data-i18n="modeGravityTitle">بئر الجاذبية والمدارات</strong>
+                <small data-i18n="modeGravitySub">النسبية العامة • ميكانيكا كبلر</small>
+              </span>
+            </button>
+
+            <button type="button" class="sim-mode-btn" data-mode="wave" role="tab" aria-selected="false">
+              <span class="sim-icon">〰</span>
+              <span class="sim-info">
+                <strong data-i18n="modeWaveTitle">الموجة الكهرومغناطيسية</strong>
+                <small data-i18n="modeWaveSub">المجال الكهربائي والمغناطيسي</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="speedSlider" data-i18n="sliderSpeedLabel">سرعة المحاكاة</label>
+              <span id="speedReadout" class="mono-val">1.0×</span>
+            </div>
+            <input type="range" id="speedSlider" min="0.2" max="2.5" step="0.1" value="1.0" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="intensitySlider" data-i18n="sliderIntensityLabel">التعقيد / مستوى الطاقة</label>
+              <span id="intensityReadout" class="mono-val">3</span>
+            </div>
+            <input type="range" id="intensitySlider" min="1" max="5" step="1" value="3" />
+          </div>
+
+          <div class="lab-action-row">
+            <button type="button" id="resetCamBtn" class="btn btn-glass btn-sm" data-i18n="resetViewBtn">إعادة ضبط الزاوية</button>
+            <button type="button" id="toggleWireframeBtn" class="btn btn-outline-gold btn-sm" data-i18n="wireframeBtn">عرض الشبكة الهندسية</button>
+          </div>
+
+          <div class="lab-note" id="labExplanation" data-i18n="labNoteAtom">
+            تمثيل ثلاثي الأبعاد للإلكترونات المدارية حول النواة الذرية مع إمكانية زيادة عدد المدارات ومستويات الطاقة.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Primary & Secondary Specializations + Courses -->
+  <section class="section tracks-section" id="tracks">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="tracksEyebrow">الأقسام الأكاديمية</span>
+        <h2 class="section-title" data-i18n="tracksTitle">الفيزياء أولاً.. والعلوم المتكاملة ثانياً</h2>
+        <p class="section-desc" data-i18n="tracksDesc">
+          مسارات تعليمية متدرجة ومصممة بدقة عالية تمنح الأولوية للفيزياء بمختبراتها ثلاثية الأبعاد، وتتكامل مع العلوم الكيميائية والحيوية والفضائية.
+        </p>
+      </div>
+
+      <!-- Pillar Highlight Cards: Physics (#1) & Sciences (#2) -->
+      <div class="specializations-grid">
+        <article class="spec-pillar spec-primary tilt-card">
+          <div class="spec-badge" data-i18n="spec1Rank">التخصص الأول • الركيزة الأساسية</div>
+          <div class="spec-icon-wrap">⚛</div>
+          <h3 data-i18n="spec1Title">الفيزياء الحديثة والكلاسيكية</h3>
+          <p data-i18n="spec1Desc">
+            من قوانين نيوتن والميكانيكا التحليلية إلى الكهرومغناطيسية وميكانيكا الكم والنسبية، مدعومة بمحاكاة 3D ومعادلات تفاعلية.
+          </p>
+          <ul class="spec-bullets">
+            <li data-i18n="spec1B1">الميكانيكا الكلاسيكية والديناميكا ثلاثية الأبعاد</li>
+            <li data-i18n="spec1B2">الكهرومغناطيسية والبصريات الموجية</li>
+            <li data-i18n="spec1B3">فيزياء الكم والذرة والفيزياء الفلكية</li>
+          </ul>
+        </article>
+
+        <article class="spec-pillar spec-secondary tilt-card">
+          <div class="spec-badge" data-i18n="spec2Rank">التخصص الثاني • التكامل العلمي</div>
+          <div class="spec-icon-wrap">🔬</div>
+          <h3 data-i18n="spec2Title">العلوم الطبيعية والتطبيقية</h3>
+          <p data-i18n="spec2Desc">
+            فهم البنية الجزيئية في الكيمياء، علوم الأرض والفضاء، والفيزياء الحيوية بمنهجية استقصائية بصرية تربط النظرية بالواقع.
+          </p>
+          <ul class="spec-bullets">
+            <li data-i18n="spec2B1">الكيمياء البنيوية والروابط الجزيئية 3D</li>
+            <li data-i18n="spec2B2">علوم الأرض والغلاف الجوي والفضاء</li>
+            <li data-i18n="spec2B3">الفيزياء الحيوية والمنهج العلمي</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Course Filters -->
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Track Filters">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">جميع البرامج</button>
+          <button type="button" class="filter-btn" data-filter="physics" data-i18n="filterPhysics">الفيزياء</button>
+          <button type="button" class="filter-btn" data-filter="science" data-i18n="filterScience">العلوم</button>
+        </div>
+        <div class="audience-filter-wrap">
+          <label for="audienceSelect" data-i18n="filterAudienceLabel">الجمهور المستهدف:</label>
+          <select id="audienceSelect" class="luxury-select">
+            <option value="all" data-i18n="audAll">الجميع</option>
+            <option value="students" data-i18n="audStudents">الطلاب</option>
+            <option value="teachers" data-i18n="audTeachers">المعلمون</option>
+            <option value="enthusiasts" data-i18n="audEnthusiasts">المهتمون بالعلوم</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dynamic Course Grid rendered by app.js -->
+      <div class="courses-grid" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Target Audience Section -->
+  <section class="section audience-section" id="audience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="audienceEyebrow">تجربة مخصصة لكل شغوف بالعلم</span>
+        <h2 class="section-title" data-i18n="audienceTitle">مصمم للطلاب والمعلمين والمهتمين بالعلوم</h2>
+      </div>
+
+      <div class="audience-grid">
+        <article class="audience-card tilt-card">
+          <div class="aud-num">01</div>
+          <h3 data-i18n="audCard1Title">للطلاب والمتفوقين</h3>
+          <p data-i18n="audCard1Desc">
+            شروحات مركزة تحول المفاهيم المجردة إلى نماذج ثلاثية الأبعاد ملموسة، مع اختبارات ذكية وتدرج من الأساسيات حتى الأولمبياد العلمي.
+          </p>
+          <div class="aud-tags">
+            <span data-i18n="audCard1T1">مسارات منهجية</span>
+            <span data-i18n="audCard1T2">تمارين تفاعلية</span>
+          </div>
+        </article>
+
+        <article class="audience-card tilt-card">
+          <div class="aud-num">02</div>
+          <h3 data-i18n="audCard2Title">للمعلمين والأكاديميين</h3>
+          <p data-i18n="audCard2Desc">
+            أدوات عرض صفية فورية ثلاثية الأبعاد، أوراق عمل جاهزة بالعربية والإنجليزية، وبيئة تدريس رقمية ترفع تفاعل الطلبة داخل المختبر والصف.
+          </p>
+          <div class="aud-tags">
+            <span data-i18n="audCard2T1">أدوات شرح 3D</span>
+            <span data-i18n="audCard2T2">حقائب تعليمية</span>
+          </div>
+        </article>
+
+        <article class="audience-card tilt-card">
+          <div class="aud-num">03</div>
+          <h3 data-i18n="audCard3Title">للمهتمين بالعلوم</h3>
+          <p data-i18n="audCard3Desc">
+            سلسلة معرفية عميقة وممتعة لاستكشاف الثقوب السوداء، ميكانيكا الكم، ونشأة الكون بأسلوب بصري أنيق يجمع بين الرصانة والمتعة.
+          </p>
+          <div class="aud-tags">
+            <span data-i18n="audCard3T1">ثقافة علمية رفيعة</span>
+            <span data-i18n="audCard3T2">استكشاف الكون</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academy Luxury Identity & Vision Section -->
+  <section class="section vision-section" id="vision">
+    <div class="container vision-grid">
+      <div class="vision-crest-showcase">
+        <div class="crest-showcase-ring"></div>
+        <div class="crest-showcase-card protected-media">
+          <img src="assets/logo.jpg" alt="HESHAM ACADEMY Emblem" draggable="false" />
+        </div>
+      </div>
+
+      <div class="vision-content">
+        <span class="section-eyebrow" data-i18n="visionEyebrow">هوية HESHAM ACADEMY</span>
+        <h2 class="section-title" data-i18n="visionTitle">أكاديمية فاخرة تلتقي فيها الأصالة العلمية بتقنية المستقبل</h2>
+        <blockquote class="vision-quote" data-i18n="visionQuote">
+          «رؤية ثاقبة .. معرفة راسخة» — نؤمن أن الفيزياء ليست مجرد معادلات صماء، بل هي لغة الكون التي تستحق أن تُرى وتُختبر في أبهى صورة.
+        </blockquote>
+        <div class="vision-pillars">
+          <div class="v-pillar">
+            <span class="v-dot">✦</span>
+            <div>
+              <strong data-i18n="vp1Title">فخامة بصرية وهدوء معرفي</strong>
+              <p data-i18n="vp1Desc">تصميم يرتكز على الكحلي الملكي والذهبي ليعكس الوقار الأكاديمي والتركيز الذهني العالي.</p>
+            </div>
+          </div>
+          <div class="v-pillar">
+            <span class="v-dot">✦</span>
+            <div>
+              <strong data-i18n="vp2Title">تكامل ثنائي اللغة AR / EN</strong>
+              <p data-i18n="vp2Desc">مصطلحات علمية دقيقة باللغتين العربية والإنجليزية لتمكين المتعلم من المراجع العالمية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extensible Multi-Format Resource Library Section -->
+  <section class="section library-section" id="library">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="libEyebrow">مكتبة ملفات قابلة للتوسيع</span>
+        <h2 class="section-title" data-i18n="libTitle">مكتبة الموارد والملفات متعددة الصيغ</h2>
+        <p class="section-desc" data-i18n="libDesc">
+          مساحة مرنة لاستضافة الكتب والملخصات (PDF / Word / PowerPoint)، الفيديوهات، الصور العلمية، وتجارب المحاكاة التفاعلية.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Library Format Filters">
+          <button type="button" class="lib-filter-btn active" data-lib-filter="all" data-i18n="libFilterAll">جميع الملفات</button>
+          <button type="button" class="lib-filter-btn" data-lib-filter="docs" data-i18n="libFilterDocs">مستندات وPDF</button>
+          <button type="button" class="lib-filter-btn" data-lib-filter="media" data-i18n="libFilterMedia">فيديو وصور</button>
+          <button type="button" class="lib-filter-btn" data-lib-filter="sim" data-i18n="libFilterSim">محاكاة 3D</button>
+        </div>
+        <div class="library-search-wrap">
+          <input type="search" id="librarySearchInput" class="luxury-input-search" data-i18n-placeholder="libSearchPlaceholder" placeholder="ابحث في المكتبة..." />
+        </div>
+      </div>
+
+      <div class="library-grid" id="libraryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Dynamic Custom Sections Root (populated from data/sections.js) -->
+  <div id="customSectionsRoot"></div>
+
+  <!-- Enrollment & Contact Section -->
+  <section class="section enroll-section" id="enroll">
+    <div class="container">
+      <div class="enroll-card">
+        <div class="enroll-info">
+          <span class="section-eyebrow" data-i18n="enrollEyebrow">انضم إلى الدفعة التأسيسية</span>
+          <h2 class="section-title" data-i18n="enrollTitle">احجز مقعدك في HESHAM ACADEMY</h2>
+          <p data-i18n="enrollDesc">
+            سجل بريدك الإلكتروني واختر صفتك للحصول على أولوية الدخول إلى المختبر ثلاثي الأبعاد والدورات التأسيسية في الفيزياء والعلوم.
+          </p>
+          <div class="domain-pill">
+            <span class="domain-dot"></span>
+            <span>heshamacademy.com</span>
+          </div>
+        </div>
+
+        <form class="enroll-form" id="enrollForm" novalidate>
+          <!-- Anti-bot Honeypot Field (hidden from real users) -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="websiteUrlTrap">Website</label>
+            <input type="text" id="websiteUrlTrap" name="website_url" tabindex="-1" autocomplete="off" />
+          </div>
+          <div class="form-row">
+            <label for="fullName" data-i18n="formNameLabel">الاسم الكامل</label>
+            <input type="text" id="fullName" required maxlength="100" placeholder="أحمد محمد / Ahmed Mohamed" />
+          </div>
+          <div class="form-row">
+            <label for="emailInput" data-i18n="formEmailLabel">البريد الإلكتروني</label>
+            <input type="email" id="emailInput" required maxlength="120" placeholder="name@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="roleInput" data-i18n="formRoleLabel">الصفة</label>
+            <select id="roleInput" class="luxury-select">
+              <option value="student" data-i18n="roleStudent">طالب</option>
+              <option value="teacher" data-i18n="roleTeacher">معلم / محاضر</option>
+              <option value="enthusiast" data-i18n="roleEnthusiast">مهتم بالعلوم</option>
+            </select>
+          </div>
+          <div class="form-row human-check-box">
+            <div class="human-check-header">
+              <label for="humanChallengeInput" data-i18n="humanCheckLabel">التحقق الأمني البشري</label>
+              <span class="human-expr" id="humanChallengeExpr">3 + 4 = ?</span>
+            </div>
+            <input type="number" id="humanChallengeInput" required inputmode="numeric" placeholder="أدخل الناتج / Enter result" />
+          </div>
+          <button type="submit" class="btn btn-gold btn-lg btn-full" data-i18n="formSubmit">
+            تأكيد الاهتمام والانضمام
+          </button>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="HESHAM ACADEMY" class="footer-logo protected-media" draggable="false" />
+        <div>
+          <strong>HESHAM ACADEMY</strong>
+          <p data-i18n="footerTagline">رؤية ثاقبة .. معرفة راسخة — الفيزياء والعلوم بتقنية 3D</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#lab3d" data-i18n="navLab">المختبر 3D</a>
+        <a href="#tracks" data-i18n="navTracks">المسارات</a>
+        <a href="#library" data-i18n="navLibrary">المكتبة</a>
+        <a href="#audience" data-i18n="navAudience">الجمهور</a>
+        <a href="#enroll" data-i18n="navEnroll">التسجيل</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 HESHAM ACADEMY</span>
+        <span class="footer-domain">heshamacademy.com</span>
+        <div class="footer-status-row">
+          <span class="footer-sec-pill" data-i18n="footerSecBadge">🛡 محمي بـ CSP • Anti-Bot</span>
+          <span class="footer-vis-pill">👁 <span id="footerVisitorCount">1</span></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Detail Modal -->
+  <div class="modal-backdrop" id="courseModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      <div class="modal-badge" id="modalTrackBadge"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-modules">
+        <h4 data-i18n="modalSyllabusTitle">محاور المسار والتجارب ثلاثية الأبعاد</h4>
+        <ul id="modalSyllabusList"></ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#lab3d" class="btn btn-glass" id="modalTryLabBtn" data-i18n="modalOpenLab">تجربة في المختبر 3D</a>
+        <a href="#enroll" class="btn btn-gold" id="modalEnrollBtn" data-i18n="modalEnroll">سجل في هذا المسار</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resource Preview Modal -->
+  <div class="modal-backdrop" id="resourceModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-dialog-wide">
+      <button type="button" class="modal-close" id="resModalCloseBtn" aria-label="Close resource modal">✕</button>
+      <div class="modal-badge" id="resModalBadge"></div>
+      <h3 class="modal-title" id="resModalTitle"></h3>
+      <div class="res-modal-body" id="resModalBody"></div>
+      <div class="modal-footer">
+        <a href="#" id="resModalDownload" class="btn btn-gold btn-lg" data-i18n="resOpenFull">فتح في نافذة مستقلة</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js r128 (Global build compatible with both http:// and file://) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="data/resources.js"></script>
+  <script src="data/sections.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/security-analytics.js"></script>
+  <script src="js/extensible.js"></script>
+  <script src="js/lab3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
